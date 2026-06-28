@@ -1,6 +1,7 @@
 package org.acme.resource;
 
 
+import jakarta.annotation.security.RolesAllowed;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
@@ -21,11 +22,13 @@ public class UserResource {
     UserRepository repository;
 
     @GET
+    @RolesAllowed("ADMIN")
     public List<User> getUsers() {
         return repository.getAllUser();
     }
 
     @POST
+    @RolesAllowed("ADMIN")
     public Response create(UserRequest user)  {
 
         UserResponse saved = repository.save(user);
@@ -36,6 +39,7 @@ public class UserResource {
     }
 
     @GET
+    @RolesAllowed("ADMIN")
     @Path("/{id}")
     public UserResponse getUser(@PathParam("id") Long id)  {
         return repository.findById(id);
