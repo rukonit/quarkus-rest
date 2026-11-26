@@ -1,6 +1,8 @@
 package org.acme.repository;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import io.opentelemetry.api.trace.Span;
+import io.opentelemetry.instrumentation.annotations.WithSpan;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;
@@ -22,7 +24,9 @@ public class UserRepository {
 
 
 
+    @WithSpan("Users.getAllUser")
     public List<User> getAllUser() {
+
         return em.createNamedQuery("User.findAll", User.class).getResultList();
     }
 

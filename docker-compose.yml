@@ -1,5 +1,14 @@
 version: "3.8"
 services:
+  artemis:
+    image: quay.io/arkmq-org/arkmq-org-broker:artemis.2.55.0
+    container_name: artemis
+    ports:
+      - "8161:8161"
+      - "5672:5672"
+    environment:
+      AMQ_USER: quarkus
+      AMQ_PASSWORD: quarkus
   postgres:
     image: postgres:16-alpine
     container_name: postgres
@@ -25,3 +34,75 @@ services:
       KC_DB_PASSWORD: password
       KEYCLOAK_ADMIN: admin
       KEYCLOAK_ADMIN_PASSWORD: admin
+
+  loki:
+    image: grafana/loki:2.9.13
+    container_name: loki
+    ports:
+      - "3100:3100"
+    command: -config.file=/etc/loki/config.yml
+    volumes:
+      - ./loki/config.yml:/etc/loki/config.yml
+
+  promtail:
+    image: grafana/promtail:3.5.1
+    container_name: promtail
+    command: -config.file=/etc/promtail/config.yml
+    volumes:
+      - ./promtail/config.yml:/etc/promtail/config.yml
+      - ./logs:/logs
+    depends_on:
+      - loki
+
+  grafana:
+    image: grafana/grafana:12.1.0
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning
+    depends_on:
+      - loki
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    container_name: prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+  tempo:
+    image: grafana/tempo:2.8.2
+    container_name: tempo
+    command:
+      - "-config.file=/etc/tempo.yml"
+    ports:
+      - "3200:3200"
+      - "4317:4317"
+      - "4318:4318"
+    volumes:
+      - ./tempo/tempo.yml:/etc/tempo.yml
+      - tempo-data:/tmp/tempo
+    depends_on:
+      - prometheus
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.98.0
+    container_name: otel-collector
+    command:
+      - "--config=/etc/otel-collector-config.yml"
+    ports:
+      - "4319:4317"  # OTLP gRPC receiver (alternative port)
+      - "4320:4318"  # OTLP HTTP receiver (alternative port)
+      - "8888:8888"  # Prometheus metrics exposed by the collector
+      - "8889:8889"  # Prometheus exporter metrics
+    volumes:
+      - ./otel/config.yml:/etc/otel-collector-config.yml
+    depends_on:
+      - tempo
+      - loki
+
+volumes:
+  tempo-data:

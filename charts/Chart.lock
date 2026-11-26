@@ -1,0 +1,9 @@
+dependencies:
+- name: postgresql
+  repository: https://charts.bitnami.com/bitnami
+  version: 18.4.0
+- name: keycloak
+  repository: https://charts.bitnami.com/bitnami
+  version: 25.2.0
+digest: sha256:64316cb7e46a5bb0e6093969f5edfe8a83258c7f78537d37290b72fa35ee2e29
+generated: "2026-07-04T12:46:02.857722-04:00"

@@ -1,0 +1,316 @@
+11:51:20 DEBUG traceId= spanId= [or.hi.qu.feature] (Quarkus Main Thread) Hibernate Features Enabled
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jpa] (Quarkus Main Thread) HHH008541: PersistenceUnitInfo [
+	name: <default>
+	persistence provider classname: null
+	classloader: null
+	excludeUnlistedClasses: true
+	JTA datasource: null
+	Non JTA datasource: null
+	Transaction type: JTA
+	PU root URL: null
+	Shared Cache Mode: null
+	Validation Mode: null
+	Jar files URLs []
+	Managed classes names [
+		org.acme.entity.User]
+	Mapping files names []
+	Properties [
+		hibernate.hbm2ddl.skip_default_import_file: true
+		hibernate.query.plan_cache_max_size: 2048
+		hibernate.default_batch_fetch_size: 16
+		hibernate.query.fail_on_pagination_over_collection_fetch: false
+		hibernate.discriminator.ignore_explicit_for_joined: false
+		hibernate.hbm2ddl.charset_name: UTF-8
+		hibernate.cache.use_reference_entries: null
+		hibernate.cache.use_query_cache: null
+		hibernate.query.in_clause_parameter_padding: true
+		hibernate.cache.use_second_level_cache: null
+		jakarta.persistence.sharedCache.mode: null
+		jakarta.persistence.database-product-name: PostgreSQL
+		hibernate.id.sequence.increment_size_mismatch_strategy: null
+		hibernate.id.optimizer.pooled.preferred: pooled-lo
+		hibernate.order_by.default_null_ordering: none
+		jakarta.persistence.validation.mode: AUTO]
+11:51:20 DEBUG traceId= spanId= [or.hi.or.boot] (Quarkus Main Thread) HHH160188: Ignoring 0 XML mappings due to 'hibernate.xml_mapping_enabled'
+11:51:20 DEBUG traceId= spanId= [or.hi.or.dialect] (Quarkus Main Thread) HHH035001: Using dialect: org.hibernate.dialect.PostgreSQLDialect, version: 13.0
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jd.lob] (Quarkus Main Thread) HHH10010002: Disabling contextual LOB creation as connection was null
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jdbc] (Quarkus Main Thread) HHH100122: Using default JDBC fetch size: -1
+11:51:20 DEBUG traceId= spanId= [or.hi.or.co.pooling] (Quarkus Main Thread) HHH10001005: Database info:
+	Database JDBC URL [undefined/unknown]
+	Database driver: undefined/unknown
+	Database dialect: PostgreSQLDialect
+	Database version: 13.0
+	Default catalog/schema: unknown/unknown
+	Autocommit mode: undefined/unknown
+	Isolation level: <unknown>
+	JDBC fetch size: undefined/unknown
+	Pool: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+11:51:20 WARN  traceId= spanId= [io.qu.config] (Quarkus Main Thread) Unrecognized configuration key "quarkus.otel.logs.include-trace-id" was provided; it will be ignored; verify that the dependency extension for this configuration is set or that you did not make a typo
+11:51:20 WARN  traceId= spanId= [io.qu.config] (Quarkus Main Thread) Unrecognized configuration key "quarkus.otel.logs.include-span-id" was provided; it will be ignored; verify that the dependency extension for this configuration is set or that you did not make a typo
+11:51:20 WARN  traceId= spanId= [io.qu.ru.lo.LoggingSetupRecorder] (Quarkus Main Thread) Log level TRACE for category 'io.quarkus.oidc' set below minimum logging level DEBUG, promoting it to DEBUG. Set the build time configuration property 'quarkus.log.category."io.quarkus.oidc".min-level' to 'TRACE' to avoid this warning
+11:51:20 DEBUG traceId= spanId= [or.hi.or.re.jdbc] (JPA Startup Thread) HHH10003030: 'hibernate.connection.provider_disables_autocommit' was enabled. This setting should only be enabled when JDBC Connections obtained by Hibernate from the ConnectionProvider have auto-commit disabled. Enabling this setting when connections have auto-commit enabled leads to execution of SQL operations outside of any JDBC transaction.
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jdbc] (JPA Startup Thread) HHH100017: Database:
+	name: PostgreSQL
+	version: 16.14
+	major: 16
+	minor: 14
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jdbc] (JPA Startup Thread) HHH100018: Driver:
+	name: PostgreSQL JDBC Driver
+	version: 42.7.11
+	major: 42
+	minor: 7
+	JDBC version: 4.2
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jd.lob] (JPA Startup Thread) HHH10010004: Disabling contextual LOB creation as Dialect reported it is not supported
+11:51:20 DEBUG traceId= spanId= [or.hi.or.jdbc] (JPA Startup Thread) HHH100122: Using default JDBC fetch size: 0
+11:51:20 DEBUG traceId= spanId= [or.hi.or.co.pooling] (JPA Startup Thread) HHH10001005: Database info:
+	Database JDBC URL [undefined/unknown]
+	Database driver: undefined/unknown
+	Database dialect: PostgreSQLDialect
+	Database version: 13.0
+	Default catalog/schema: unknown/unknown
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	JDBC fetch size: undefined/unknown
+	Pool: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+11:51:20 DEBUG traceId= spanId= [or.hi.or.factory] (JPA Startup Thread) HHH90020001: Instantiating factory [9d9d0474-44b3-42b4-9d9b-4da7f88165cb] with settings: {jakarta.persistence.validation.mode=AUTO, hibernate.format_sql=true, hibernate.hbm2ddl.schema-generation.script.append=false, hibernate.connection.handling_mode=DELAYED_ACQUISITION_AND_RELEASE_BEFORE_TRANSACTION_COMPLETION, jakarta.persistence.sql-load-script-source=null, hibernate.cache.use_query_cache=true, hibernate.xml_mapping_enabled=false, jakarta.persistence.database-product-name=PostgreSQL, hibernate.hbm2ddl.charset_name=UTF-8, hibernate.highlight_sql=true, hibernate.query.plan_cache_max_size=2048, hibernate.id.sequence.increment_size_mismatch_strategy=NONE, hibernate.hbm2ddl.skip_default_import_file=true, jakarta.persistence.sharedCache.mode=ENABLE_SELECTIVE, hibernate.id.optimizer.pooled.preferred=pooled-lo, org.hibernate.flushMode=AUTO, hibernate.show_sql=true, jakarta.persistence.create-database-schemas=false, hibernate.query.fail_on_pagination_over_collection_fetch=false, hibernate.order_updates=true, hibernate.order_by.default_null_ordering=none, jakarta.persistence.schema-generation.scripts.action=none, hibernate.cdi.extensions=false, hibernate.allow_update_outside_transaction=false, hibernate.boot.allow_jdbc_metadata_access=true, hibernate.cache.use_reference_entries=true, hibernate.persistenceUnitName=<default>, hibernate.cache.use_second_level_cache=true, hibernate.query.in_clause_parameter_padding=true, hibernate.transaction.coordinator_class=class org.hibernate.resource.transaction.backend.jta.internal.JtaTransactionCoordinatorBuilderImpl, hibernate.discriminator.ignore_explicit_for_joined=false, hibernate.connection.provider_disables_autocommit=true, hibernate.connection.datasource=io.quarkus.agroal.runtime.OpenTelemetryAgroalDataSource@59b96354, hibernate.cache.region.factory_class=org.infinispan.quarkus.hibernate.cache.QuarkusInfinispanRegionFactory, jakarta.persistence.schema-generation.database.action=update, jakarta.persistence.database-product-version=null, hibernate.default_batch_fetch_size=16}
+11:51:20 DEBUG traceId= spanId= [or.hi.HQL_FUNCTIONS] (JPA Startup Thread) Available HQL Functions:
+	abs(NUMERIC arg)
+	Double acos(NUMERIC arg)
+	Double acosh(NUMERIC arg)
+	Boolean any(BOOLEAN predicate)
+	array( ... )
+	array_agg(arg)
+	array_append( ... )
+	array_concat( ... )
+	Boolean array_contains(ARRAY haystackArray, OBJECT needleElementOrArray)
+	Boolean array_contains_nullable(ARRAY haystackArray, OBJECT needleElementOrArray)
+	array_fill(OBJECT element, INTEGER elementCount)
+	array_fill_list(OBJECT element, INTEGER elementCount)
+	array_get(ARRAY array, INTEGER index)
+	Boolean array_includes(ARRAY haystackArray, OBJECT needleArray)
+	Boolean array_includes_nullable(ARRAY haystackArray, OBJECT needleArray)
+	Boolean array_intersects(ARRAY array0, OBJECT array1)
+	Boolean array_intersects_nullable(ARRAY array0, OBJECT array1)
+	Integer array_length(ARRAY array)
+	array_list( ... )
+	Boolean array_overlaps(ARRAY array0, OBJECT array1)
+	Boolean array_overlaps_nullable(ARRAY array0, OBJECT array1)
+	Integer array_position(ARRAY array, OBJECT element[, INTEGER startPosition])
+	int[] array_positions(ARRAY array, OBJECT element)
+	List array_positions_list(ARRAY array, OBJECT element)
+	array_prepend( ... )
+	array_remove( ... )
+	array_remove_index( ... )
+	array_replace(ARRAY array, OBJECT old, OBJECT new)
+	array_reverse( ... )
+	array_set( ... )
+	array_slice(ARRAY array, INTEGER start, INTEGER end)
+	array_sort( ... )
+	String array_to_string( ... )
+	array_trim( ... )
+	Integer ascii(STRING arg)
+	Double asin(NUMERIC arg)
+	Double asinh(NUMERIC arg)
+	Double atan(NUMERIC arg)
+	Double atan2(NUMERIC arg0, NUMERIC arg1)
+	Double atanh(NUMERIC arg)
+	avg(arg)
+	bit_and(arg)
+	Integer bit_length(STRING_OR_CLOB arg)
+	bit_or(arg)
+	bitand(arg0, arg1)
+	bitnot(arg)
+	bitor(arg0, arg1)
+	bitxor(arg0, arg1)
+	Boolean bool_and(BOOLEAN predicate)
+	Boolean bool_or(BOOLEAN predicate)
+	cast(arg as Type)
+	Double cbrt(NUMERIC arg)
+	ceiling(NUMERIC arg)
+	Character char(INTEGER arg)
+	Integer character_length(STRING_OR_CLOB arg)
+	Character chr(INTEGER arg)
+	coalesce(arg0[, arg1[, ...]])
+	String collate(STRING string as COLLATION collation)
+	(STRING string0[, STRING string1[, ...]])
+	Double corr(NUMERIC arg0, NUMERIC arg1)
+	Double cos(NUMERIC arg)
+	Double cosh(NUMERIC arg)
+	Double cot(NUMERIC arg)
+	Long count([distinct ]{arg|*})
+	Double covar_pop(NUMERIC arg0, NUMERIC arg1)
+	Double covar_samp(NUMERIC arg0, NUMERIC arg1)
+	Double cume_dist([arg0[, ...]])
+	Date current date
+	Date current time
+	Date current timestamp
+	Date current_date
+	Instant current_instant
+	Date current_time
+	Date current_timestamp
+	date_trunc(STRING field, TEMPORAL datetime)
+	dateadd(TEMPORAL_UNIT field, INTEGER magnitude, TEMPORAL datetime)
+	Long|Double datediff(TEMPORAL_UNIT field, TEMPORAL start, TEMPORAL end)
+	Double degrees(NUMERIC arg)
+	Long dense_rank([arg0[, ...]])
+	Boolean every(BOOLEAN predicate)
+	Double exp(NUMERIC arg)
+	extract(TEMPORAL_UNIT field from TEMPORAL arg)
+	first_valueANY value
+	floor(NUMERIC arg)
+	String format(TEMPORAL datetime as STRING pattern)
+	greatest(COMPARABLE arg0, COMPARABLE arg1[, arg2[, ...]])
+	String hex(arg)
+	ifnull(arg0, arg1)
+	String initcap(arg)
+	String insert(STRING string, INTEGER start, INTEGER length, STRING replacement)
+	Instant instant
+	String json_array([arg0[, ...]])
+	String json_array_append(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_array_insert(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_arrayagg(arg0[, arg1])
+	Boolean json_exists(IMPLICIT_JSON arg0, STRING arg1)
+	String json_insert(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_mergepatch(IMPLICIT_JSON arg0, IMPLICIT_JSON arg1[, arg2[, ...]])
+	String json_object( ... )
+	String json_objectagg(arg0, arg1[, arg2, arg3])
+	String json_query( ... )
+	String json_remove(IMPLICIT_JSON arg0, STRING arg1)
+	String json_replace(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	String json_set(IMPLICIT_JSON arg0, STRING arg1, ANY arg2)
+	json_value( ... )
+	lagANY value[, INTEGER offset[, ANY default]]
+	last_valueANY value
+	leadANY value[, INTEGER offset[, ANY default]]
+	least(COMPARABLE arg0, COMPARABLE arg1[, arg2[, ...]])
+	String left(STRING string, INTEGER length)
+	length
+	String listagg(STRING arg0, STRING arg1)
+	Double ln(NUMERIC arg)
+	LocalDate local date
+	LocalDateTime local datetime
+	LocalTime local time
+	LocalDate local_date
+	LocalDateTime local_datetime
+	LocalTime local_time
+	Date localtime
+	Date localtimestamp
+	Integer locate(STRING pattern, STRING string[, INTEGER start])
+	Double log(NUMERIC arg0[, NUMERIC arg1])
+	Double log10(NUMERIC arg)
+	String lower(STRING string)
+	String lpad(STRING string, INTEGER length[, STRING padding])
+	String ltrim(STRING string[, STRING characters])
+	Date make_date(INTEGER arg0, INTEGER arg1, INTEGER arg2)
+	Date make_time(INTEGER arg0, INTEGER arg1, INTEGER arg2)
+	Date make_timestamp(INTEGER arg0, INTEGER arg1, INTEGER arg2, INTEGER arg3, INTEGER arg4, INTEGER arg5)
+	Date make_timestamptz(INTEGER arg0, INTEGER arg1, INTEGER arg2, INTEGER arg3, INTEGER arg4, INTEGER arg5[, INTEGER arg6])
+	max(COMPARABLE arg)
+	byte[] md5(arg)
+	Double median(NUMERIC arg)
+	min(COMPARABLE arg)
+	Integer mod(INTEGER arg0, INTEGER arg1)
+	mode()
+	nth_valueANY value, INTEGER nth
+	nullif(arg0, arg1)
+	Integer octet_length(STRING_OR_CLOB arg)
+	OffsetDateTime offset datetime
+	OffsetDateTime offset_datetime
+	Integer ordinal(ENUM arg)
+	String overlay(string placing replacement from start[ for length])
+	String pad(STRING string with INTEGER length {leading|trailing}[ STRING character])
+	Double percent_rank([arg0[, ...]])
+	percentile_cont(NUMERIC arg)
+	percentile_disc(NUMERIC arg)
+	Double pi
+	Integer position(STRING pattern in STRING string)
+	Double power(NUMERIC arg0, NUMERIC arg1)
+	Double radians(NUMERIC arg)
+	Long rank([arg0[, ...]])
+	(STRING string, STRING pattern[, STRING flags])
+	Double regr_avgx(NUMERIC arg0, NUMERIC arg1)
+	Double regr_avgy(NUMERIC arg0, NUMERIC arg1)
+	Double regr_count(NUMERIC arg0, NUMERIC arg1)
+	Double regr_intercept(NUMERIC arg0, NUMERIC arg1)
+	Double regr_r2(NUMERIC arg0, NUMERIC arg1)
+	Double regr_slope(NUMERIC arg0, NUMERIC arg1)
+	Double regr_sxx(NUMERIC arg0, NUMERIC arg1)
+	Double regr_sxy(NUMERIC arg0, NUMERIC arg1)
+	Double regr_syy(NUMERIC arg0, NUMERIC arg1)
+	String repeat(STRING string, INTEGER times)
+	String replace(STRING string, STRING pattern, STRING replacement)
+	String reverse(STRING arg)
+	String right(STRING string, INTEGER length)
+	round(NUMERIC number[, INTEGER places])
+	Long row_number()
+	String rpad(STRING string, INTEGER length[, STRING padding])
+	String rtrim(STRING string[, STRING characters])
+	byte[] sha(arg)
+	Integer sign(NUMERIC arg)
+	Double sin(NUMERIC arg)
+	Double sinh(NUMERIC arg)
+	String soundex(arg)
+	sql
+	Double sqrt(NUMERIC arg)
+	Double stddev(NUMERIC arg)
+	Double stddev_pop(NUMERIC arg)
+	Double stddev_samp(NUMERIC arg)
+	String str(arg)
+	String string(ENUM arg)
+	String substr(STRING string, INTEGER start[, INTEGER length])
+	String substring(STRING string{ from|,} INTEGER start[{ for|,} INTEGER length])
+	sum(arg)
+	Double tan(NUMERIC arg)
+	Double tanh(NUMERIC arg)
+	timestampadd(TEMPORAL_UNIT field, INTEGER magnitude, TEMPORAL datetime)
+	Long|Double timestampdiff(TEMPORAL_UNIT field, TEMPORAL start, TEMPORAL end)
+	String to_char(ANY arg0[, STRING arg1, STRING arg2])
+	Date to_date(STRING arg0[, STRING arg1, STRING arg2])
+	Double to_number(STRING arg0[, STRING arg1, STRING arg2])
+	Date to_timestamp(STRING arg0[, STRING arg1, STRING arg2])
+	String translate(STRING arg0, STRING arg1, STRING arg2)
+	String trim([[{leading|trailing|both} ][STRING arg0 ]from] STRING arg1)
+	trunc( ... )
+	truncate( ... )
+	String upper(STRING string)
+	Double var_pop(NUMERIC arg)
+	Double var_samp(NUMERIC arg)
+	Double variance(NUMERIC arg)
+	String xmlagg( ... )
+	String xmlcomment(STRING arg)
+	String xmlconcat( ... )
+	String xmlelement( ... )
+	Boolean xmlexists( ... )
+	String xmlforest( ... )
+	String xmlpi( ... )
+	String xmlquery( ... )
+
+11:51:20 DEBUG traceId= spanId= [or.hi.or.service] (JPA Startup Thread) HHH010454: EventListenerRegistry access via ServiceRegistry is deprecated - use 'sessionFactory.getEventEngine().getListenerRegistry()' instead
+11:51:20 DEBUG traceId= spanId= [or.hi.ma.Table] (JPA Startup Thread) No alter strings for table: users
+11:51:20 INFO  traceId= spanId= [io.qu.oi.ru.de.ui.OidcDevUiRecorder] (Quarkus Main Thread) OIDC Dev Console: discovering the provider metadata at http://localhost:8081/realms/test-auth/.well-known/openid-configuration
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.co.ru.OidcCommonUtils] (vert.x-eventloop-thread-1) Discovered OIDC metadata: {"issuer":"http://localhost:8081/realms/test-auth","authorization_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/auth","token_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/token","introspection_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/token/introspect","userinfo_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/userinfo","end_session_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/logout","frontchannel_logout_session_supported":true,"frontchannel_logout_supported":true,"jwks_uri":"http://localhost:8081/realms/test-auth/protocol/openid-connect/certs","check_session_iframe":"http://localhost:8081/realms/test-auth/protocol/openid-connect/login-status-iframe.html","grant_types_supported":["authorization_code","implicit","refresh_token","password","client_credentials","urn:ietf:params:oauth:grant-type:device_code","urn:openid:params:grant-type:ciba"],"acr_values_supported":["0","1"],"response_types_supported":["code","none","id_token","token","id_token token","code id_token","code token","code id_token token"],"subject_types_supported":["public","pairwise"],"id_token_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512"],"id_token_encryption_alg_values_supported":["RSA-OAEP","RSA-OAEP-256","RSA1_5"],"id_token_encryption_enc_values_supported":["A256GCM","A192GCM","A128GCM","A128CBC-HS256","A192CBC-HS384","A256CBC-HS512"],"userinfo_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512","none"],"userinfo_encryption_alg_values_supported":["RSA-OAEP","RSA-OAEP-256","RSA1_5"],"userinfo_encryption_enc_values_supported":["A256GCM","A192GCM","A128GCM","A128CBC-HS256","A192CBC-HS384","A256CBC-HS512"],"request_object_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512","none"],"request_object_encryption_alg_values_supported":["RSA-OAEP","RSA-OAEP-256","RSA1_5"],"request_object_encryption_enc_values_supported":["A256GCM","A192GCM","A128GCM","A128CBC-HS256","A192CBC-HS384","A256CBC-HS512"],"response_modes_supported":["query","fragment","form_post","query.jwt","fragment.jwt","form_post.jwt","jwt"],"registration_endpoint":"http://localhost:8081/realms/test-auth/clients-registrations/openid-connect","token_endpoint_auth_methods_supported":["private_key_jwt","client_secret_basic","client_secret_post","tls_client_auth","client_secret_jwt"],"token_endpoint_auth_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512"],"introspection_endpoint_auth_methods_supported":["private_key_jwt","client_secret_basic","client_secret_post","tls_client_auth","client_secret_jwt"],"introspection_endpoint_auth_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512"],"authorization_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512"],"authorization_encryption_alg_values_supported":["RSA-OAEP","RSA-OAEP-256","RSA1_5"],"authorization_encryption_enc_values_supported":["A256GCM","A192GCM","A128GCM","A128CBC-HS256","A192CBC-HS384","A256CBC-HS512"],"claims_supported":["aud","sub","iss","auth_time","name","given_name","family_name","preferred_username","email","acr"],"claim_types_supported":["normal"],"claims_parameter_supported":true,"scopes_supported":["openid","address","web-origins","offline_access","phone","email","microprofile-jwt","acr","profile","roles"],"request_parameter_supported":true,"request_uri_parameter_supported":true,"require_request_uri_registration":true,"code_challenge_methods_supported":["plain","S256"],"tls_client_certificate_bound_access_tokens":true,"revocation_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/revoke","revocation_endpoint_auth_methods_supported":["private_key_jwt","client_secret_basic","client_secret_post","tls_client_auth","client_secret_jwt"],"revocation_endpoint_auth_signing_alg_values_supported":["PS384","ES384","RS384","HS256","HS512","ES256","RS256","HS384","ES512","PS256","PS512","RS512"],"backchannel_logout_supported":true,"backchannel_logout_session_supported":true,"device_authorization_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/auth/device","backchannel_token_delivery_modes_supported":["poll","ping"],"backchannel_authentication_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/ext/ciba/auth","backchannel_authentication_request_signing_alg_values_supported":["PS384","ES384","RS384","ES256","RS256","ES512","PS256","PS512","RS512"],"require_pushed_authorization_requests":false,"pushed_authorization_request_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/ext/par/request","mtls_endpoint_aliases":{"token_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/token","revocation_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/revoke","introspection_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/token/introspect","device_authorization_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/auth/device","registration_endpoint":"http://localhost:8081/realms/test-auth/clients-registrations/openid-connect","userinfo_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/userinfo","pushed_authorization_request_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/ext/par/request","backchannel_authentication_endpoint":"http://localhost:8081/realms/test-auth/protocol/openid-connect/ext/ciba/auth"}}
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.OidcProviderClientImpl] (vert.x-eventloop-thread-1) Get verification JWT Key Set at http://localhost:8081/realms/test-auth/protocol/openid-connect/certs
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.OidcProviderClientImpl] (vert.x-eventloop-thread-1) Request succeeded: {"keys":[{"kid":"-q75kzMzPgK79tn54KmX5GmCXQ2GsQ19frRaPw6XWTo","kty":"RSA","alg":"RSA-OAEP","use":"enc","n":"xRcgbv-_88OzxarF7mkwxQN0XRTkf94psxduzEyx6r-SnBV3Dtq9gZIG24K2s9Rj508gQK-A6mPuK5rWN9zJydsvV-gh9K0YOuf5k3JOSVfLU37TA_l1Gocvmh3iU6UUzpDu96MqtcZYq_StrbTGelB5zg7cAbKXG9K4rQqJeMtMkxevH2hT7ydOyPq4Mx4oSOrPsokPidGWWpUH7Y5uW6fRIPOVVNjgXcsjB_sO7gllsiJoKWQyvAo_hjOtJyBqweCi_KJG2v4xgF-MAkTZBOhj44Qjp_oAAph4crufzVofY4qCH6_8-5NbibTwqHReRpnO0nD2Vi3sZCe9GrnJ5w","e":"AQAB","x5c":["MIICoTCCAYkCBgGfDCUQCzANBgkqhkiG9w0BAQsFADAUMRIwEAYDVQQDDAl0ZXN0LWF1dGgwHhcNMjYwNjI4MDI1MTIzWhcNMzYwNjI4MDI1MzAzWjAUMRIwEAYDVQQDDAl0ZXN0LWF1dGgwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDFFyBu/7/zw7PFqsXuaTDFA3RdFOR/3imzF27MTLHqv5KcFXcO2r2Bkgbbgraz1GPnTyBAr4DqY+4rmtY33MnJ2y9X6CH0rRg65/mTck5JV8tTftMD+XUahy+aHeJTpRTOkO73oyq1xlir9K2ttMZ6UHnODtwBspcb0ritCol4y0yTF68faFPvJ07I+rgzHihI6s+yiQ+J0ZZalQftjm5bp9Eg85VU2OBdyyMH+w7uCWWyImgpZDK8Cj+GM60nIGrB4KL8okba/jGAX4wCRNkE6GPjhCOn+gACmHhyu5/NWh9jioIfr/z7k1uJtPCodF5Gmc7ScPZWLexkJ70aucnnAgMBAAEwDQYJKoZIhvcNAQELBQADggEBAALHZRYn7zEDIJnmhCSRqxaY4dgmB8fU2xSlip4UoOVBXDVe7y+vkoGkL8i5fN7Jt6KkmfprNj6wwYk3f3aBFopbQ198yziyVCQ0mvPUm6gDpEwCRIShxeSK4fUsSoEyVG1HbuROqlOhoMHbxXibULZH7m25JyoHLZBrwf3bTmo3IbX5/2luDi0Yy3VaD3OygeVrKNjYmSCpxIy9GtnJ0uAL683wcVymAVSyQC/H+1hNkzbYNDwi01W8zkWDuIHYCwYHC6uKj4sTDsd6YitQdkEoLW3AQ5nHpnlTX3yui3EILNA+ViodcAuyOd1XLjwegOvVsVv8TA7NaRSErQ4owLo="],"x5t":"mhRmEH7jSrZkjd6OFL26ekm7bCU","x5t#S256":"3Q0_T0daEXbHc0UJav1q0pnFluCxqsS6FkrB85AR11A"},{"kid":"ltg3khfPCk0IgH9IQ7O-ONzzt0n36rgRWhFT-_gkzJw","kty":"RSA","alg":"RS256","use":"sig","n":"yUXx5jnN5TcKFOKCL4qt2BymL-V26rvScI-av_0Bzhc1jM4xJDMHeEvUWH0G6zZRjmiv5rnyGbTytpDVp4z322h0enrZu7Fh9NxZnB88KPzJNu22G451TbJTkIEN3iqWLKFh2hxyT4XzJgCgsSioR7C9a_DnFEpjJu6nMnrOD88IQ_5QyUJeOSRRf-IuWwOwQJ-A5_CRjz8P0rLaLFB71tgb8Xd5ljoBuxKZSdSb7cPOn_P1MCgeLbA5dsXcE0LlSRpPgjOfstagBauooFtWLofDc-O99op9BObdK8Du9NdlQGIjqJ12ZJOMvKokf5XCPDuv31waUaSTpdY7x6NygQ","e":"AQAB","x5c":["MIICoTCCAYkCBgGfDCUPNjANBgkqhkiG9w0BAQsFADAUMRIwEAYDVQQDDAl0ZXN0LWF1dGgwHhcNMjYwNjI4MDI1MTIzWhcNMzYwNjI4MDI1MzAzWjAUMRIwEAYDVQQDDAl0ZXN0LWF1dGgwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDJRfHmOc3lNwoU4oIviq3YHKYv5Xbqu9Jwj5q//QHOFzWMzjEkMwd4S9RYfQbrNlGOaK/mufIZtPK2kNWnjPfbaHR6etm7sWH03FmcHzwo/Mk27bYbjnVNslOQgQ3eKpYsoWHaHHJPhfMmAKCxKKhHsL1r8OcUSmMm7qcyes4PzwhD/lDJQl45JFF/4i5bA7BAn4Dn8JGPPw/SstosUHvW2Bvxd3mWOgG7EplJ1Jvtw86f8/UwKB4tsDl2xdwTQuVJGk+CM5+y1qAFq6igW1Yuh8Nz4732in0E5t0rwO7012VAYiOonXZkk4y8qiR/lcI8O6/fXBpRpJOl1jvHo3KBAgMBAAEwDQYJKoZIhvcNAQELBQADggEBALsXvF3KzDGNWHhVkZLg+xclIi7GySClfOtrKLI773vfOl09OFUPKE9NZqsI7GhPwfEFSe77UUAyQ2mPTSeVESOMqJn+ci1c2yYdIE++tsMC1V6rHIaQRVh/OW9vxJj/MYEgO0L27NxLLghn3jWelkVkXUN5HqVqWQTG2m4ulEzfyeBccKPrjqMvs3+epTYFn2lVoC2pf4bBqzeyVTKxrzUgF5WFMK8vMClxIdkr3RP01HZ8NhFPheTKKDtfOY9w+XA9VlALNfORHcSmL92h9q6TQX0xIU70qtvUqCUBZuNqqqKO/n40KqTfJvDh3LaTc+0KNdFzWwot3tGSjux9ez0="],"x5t":"L2fYbgVyA-g55PYqEpunDrgpiVE","x5t#S256":"y6JicIt_E-kRX3rwZQoUfMk1yHZoA0JNneEcFxEoDWI"}]}
+11:51:20 WARN  traceId= spanId= [io.qu.config] (Quarkus Main Thread) The "quarkus.hibernate-orm.database.generation" config property is deprecated and should not be used anymore.
+11:51:20 WARN  traceId= spanId= [io.qu.config] (Quarkus Main Thread) The "quarkus.log.file.enable" config property is deprecated and should not be used anymore.
+11:51:20 INFO  traceId= spanId= [io.sm.re.me.amqp] (Quarkus Main Thread) SRMSG16201: AMQP broker configured to localhost:5672 for channel orders
+11:51:20 WARN  traceId= spanId= [io.sm.re.me.provider] (Quarkus Main Thread) SRMSG00208: The connector 'IncomingConnector{channel:'orders', attribute:'mp.messaging.incoming.orders'}' has no downstreams
+11:51:20 WARN  traceId= spanId= [io.sm.re.me.provider] (Quarkus Main Thread) SRMSG00207: Some components are not connected to either downstream consumers or upstream producers:
+	- IncomingConnector{channel:'orders', attribute:'mp.messaging.incoming.orders'} has no downstream
+
+11:51:20 INFO  traceId= spanId= [io.quarkus] (Quarkus Main Thread) code-with-quarkus 1.0.2-SNAPSHOT on JVM (powered by Quarkus 3.36.3) started in 0.961s. Listening on: http://localhost:8080
+11:51:20 INFO  traceId= spanId= [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+11:51:20 INFO  traceId= spanId= [io.quarkus] (Quarkus Main Thread) Installed features: [agroal, cdi, compose, hibernate-orm, jdbc-postgresql, messaging, messaging-amqp, micrometer, narayana-jta, oidc, opentelemetry, rest, rest-jackson, security, smallrye-context-propagation, smallrye-health, vertx]
+11:51:20 INFO  traceId= spanId= [io.qu.de.de.RuntimeUpdatesProcessor] (vert.x-worker-thread-3) Live reload total time: 1.410s 
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.OidcAuthenticationMechanism] (vert.x-eventloop-thread-7) Resolved OIDC tenant id: Default
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.BearerAuthenticationMechanism] (vert.x-eventloop-thread-7) Starting a bearer access token authentication
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.OidcUtils] (vert.x-eventloop-thread-7) Looking for a token in the authorization header
+11:51:20 DEBUG traceId= spanId= [io.qu.oi.ru.BearerAuthenticationMechanism] (vert.x-eventloop-thread-7) Bearer access token is not available
+11:51:20 INFO  traceId= spanId= [io.qu.ht.access-log] (vert.x-worker-thread-5) 127.0.0.1 - - [26/Nov/2026:11:51:20 -0500] "GET /q/metrics HTTP/1.1" 200 11541
+11:51:25 DEBUG traceId= spanId= [or.hi.or.factory] (Shutdown thread) HHH90020005: Closing factory [9d9d0474-44b3-42b4-9d9b-4da7f88165cb]
+11:51:26 DEBUG traceId= spanId= [or.hi.or.beans] (Shutdown thread) HHH10005004: Stopping BeanContainer: io.quarkus.hibernate.orm.runtime.cdi.QuarkusArcBeanContainer@d591dbb
+11:51:26 INFO  traceId= spanId= [io.quarkus] (Shutdown thread) code-with-quarkus stopped in 1.059s
